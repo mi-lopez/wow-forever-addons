@@ -1,10 +1,9 @@
-# WoW Multibox (WoW Forever)
+# WoW Forever addons (multibox)
 
-Respaldo de la configuracion de multibox de 5 clientes (equipo Morthevan).
+Addons propios del multibox (el WoW Switcher esta en el repo wow-switcher). Respaldo de la configuracion de multibox de 5 clientes (equipo Morthevan).
 
 - `addons/CentroDeMando` — panel `/cm`: estado del grupo, quests de los alts, auto-quests, binds unificados (`/cm binds`), interfaz limpia (`/cm ui`), borde de clase, `/cm invite` + marcas (F1), barra de lanzamiento con color de clase.
 - `addons/AjustesPorCuenta` — graficos por cuenta (`/apc low`), modo FPS de alts, perfiles solo/multi, `/apc dump`.
-- `WoWSwitcher/` — alternar ventanas con Alt+1..5.
 - `docs/` — mapa de binds en PDF y su generador.
 
 ## Restaurar
