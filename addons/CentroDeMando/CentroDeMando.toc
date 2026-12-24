@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Command Center
+## Notes: Multibox panel: quests your alts are missing (with Share button), bags, gold, durability, XP, buffs and group alerts. Auto accept / turn in quests where OneForAll is not loaded.
+## Author: Miguel
+## Version: 1.0.0
+## SavedVariables: CentroDeMandoDB
+
+CentroDeMando.lua
+QuestAuto.lua
+Binds.lua

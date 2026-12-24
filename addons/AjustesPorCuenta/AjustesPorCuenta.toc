@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Account Settings
+## Notes: Saves sound, FPS and graphics per account (multibox): each account gets its own settings back on login.
+## Author: Miguel
+## Version: 1.0.0
+## SavedVariables: AjustesPorCuentaDB
+
+AjustesPorCuenta.lua

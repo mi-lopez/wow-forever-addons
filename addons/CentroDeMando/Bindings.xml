@@ -1,0 +1,4 @@
+<Bindings>
+  <Binding name="CENTRODEMANDO_SHARE" header="CENTRODEMANDO" category="BINDING_HEADER_CENTRODEMANDO">CentroDeMando_ShareNext()</Binding>
+  <Binding name="CENTRODEMANDO_TOGGLE" category="BINDING_HEADER_CENTRODEMANDO">CentroDeMando_Toggle()</Binding>
+</Bindings>
