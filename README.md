@@ -7,7 +7,7 @@ Addons propios del multibox (el WoW Switcher esta en el repo wow-switcher). Resp
 - `docs/` — mapa de binds en PDF y su generador.
 
 ## Restaurar
-Copiar `addons/*` a `World of Warcraft\_forever_\Interface\AddOns\` y `WoWSwitcher/` a `C:\Users\migue\WoWSwitcher`.
+Copiar `addons/*` a `World of Warcraft\_forever_\Interface\AddOns\`.
 
 ## Respaldar de nuevo
 Doble clic en `Respaldar.bat` (o `sh backup.sh`).
